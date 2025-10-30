@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "902053717175",
+    "project_id": "habbit-builder-362c4",
+    "storage_bucket": "habbit-builder-362c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902053717175:android:08cfb50be60af196925932",
+        "android_client_info": {
+          "package_name": "com.example.habbit_builder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_SErV2M9O6wnjvHv9jA8mP46_EK2fBRg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
